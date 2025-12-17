@@ -1,0 +1,18 @@
+# Entorno virtual
+dj/
+venv/
+
+# Python cache
+*.pyc
+__pycache__/
+
+# Django
+db.sqlite3
+
+# Logs
+*.log
+
+# Configuración
+.env
+
+django_tutorial/settings.py
